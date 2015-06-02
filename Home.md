@@ -1,1 +1,4 @@
-#Welcome to the Fast-Appi wiki
+#Bienvenido al repositorio Fast-Appi wiki
+
+Fast Appi es un framework basado en JQuery que permite crear una Web dinámica y usando la mayoría de clases que te gustan nombrar en tu html sin más empesemos:
+ 
