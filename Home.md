@@ -1,6 +1,6 @@
 #Bienvenido al repositorio Fast-Appi wiki
 
-Fast-Appi es un framework basado en JQuery que permite crear una Web dinámica y usando la mayoría de clases que te gustan nombrar en tu HTML sin más empecemos:
+Fast-Appi es un framework basado en JQuery que permite crear una Web dinámica y usando la mayoría de clases que te gustan nombrar en tu HTML5 sin más empecemos:
 
  * Con este js damos entarda al grafo:
 
@@ -36,4 +36,5 @@ api.main();
                       
                       `Tit_(1...6)`:Crea un h(1...6) con el texto del activador si lo tiene.
 
+Si coloca clases en div no saldran titulos, solo en etiquetas HTML5 por semántica.
 		
