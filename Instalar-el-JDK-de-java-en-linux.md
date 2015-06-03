@@ -2,7 +2,7 @@ Check if java JDK is installed correctly
 
 `dpkg --list | grep -i jdk`
 
-`if not install JDK`
+if not install JDK
 
 `sudo add-apt-repository ppa:webupd8team/java`
 
