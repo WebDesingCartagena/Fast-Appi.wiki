@@ -11,7 +11,7 @@ $(document).ready(function()
 api.main();
 });`
 
-`api` es una variable que contiene a un nuevo objeto `doc` que tiene 2 parámetros uno es una id y otro es una clase que se le pueden dar el nombre que sea. el grafo buscara los elementos HTML que tengan las `ids` u `clases` iguales a las que se introducen pero con un ligero cambio, los invito a clonar el repositorio y mirar el '`index.html`' donde hay explico todo.
+`api` es una variable que contiene a un nuevo objeto `doc` que tiene 2 parámetros uno es una id y otro es una clase que se le pueden dar el nombre que sea. el grafo buscara los elementos HTML que tengan las `ids` o `clases` iguales a las que se introducen pero con un ligero cambio, los invito a clonar el repositorio y mirar el '`index.html`' donde hay explico todo.
 
 Llamamos activadores a las id
 y esclavos a las clases.
