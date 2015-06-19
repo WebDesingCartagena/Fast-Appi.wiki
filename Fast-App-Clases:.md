@@ -78,6 +78,7 @@ Este captura todos los botones de todas las clases que empiecen por `acv` y al m
      app_1.main();
      app_2.main(); </script>
 
+_Para que una clase de un objeto pueda ocultar el contenedor bajo el poder de otra clase de otro objeto se utiliza la clase `nombreClase_off`_
      
 
 
