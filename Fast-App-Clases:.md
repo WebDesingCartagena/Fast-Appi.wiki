@@ -1,3 +1,5 @@
+
+***
 ##1. Archivos primarios
 Estos son los archivo necesarios para poder utilizar [Fast-Appi Clases](https://github.com/barjuegocreador93/Fast-Appi/tree/master/fast-appi_clases) 
 
@@ -62,7 +64,7 @@ Sub buttons de un button
      <div class="acv_Index"></div>
 
 
-Este captura todos los botones de todas las clases que empiecen por `acv` y al mimso tiempo la clase `getText` y los ubica dentro del div como un índice de un libro.
+> _Este captura todos los botones de todas las clases que empiecen por `acv` y al mimso tiempo la clase `getText` y los ubica dentro del div como un índice de un libro._
 
 ## Si se tienen dos o más objetos del tipo `doc` como:
 
@@ -78,7 +80,9 @@ Este captura todos los botones de todas las clases que empiecen por `acv` y al m
      app_1.main();
      app_2.main(); </script>
 
-_Para que una clase de un objeto pueda ocultar el contenedor bajo el poder de otra clase de otro objeto se utiliza la clase `nombreClase_off`_
-     
+> _Para que una clase de un objeto pueda ocultar el contenedor bajo el poder de otra clase de otro objeto se utiliza la clase `nombreClase_off`_
+   
+
+  
 
 
