@@ -1,16 +1,16 @@
-##1. Archivos primaros
+##1. Archivos primarios
 Estos son los archivo necesarios para poder utilizar [Fast-Appi Clases](https://github.com/barjuegocreador93/Fast-Appi/tree/master/fast-appi_clases) 
 
 1. `jquery-1.11.3.min.js`
 2. `FST-APP.js`
 
-### Codigo html después de la etiqueta body:
+### Código html después de la etiqueta body:
 
 `<script src="jquery-1.11.3.min.js" type="text/javascript"></script>`
 
 `<script src="FST-APP.js" type="text/javascript"></script>`
 
-##2. Despues En su html...
+##2. Después En su html...
 Crea un script que permitirá utilizar las clases `acv` para buttons y `sc` para dinamizar los contenedores html.
 
      <script> $(document).ready(fucntion()
@@ -26,7 +26,6 @@ Crea un script que permitirá utilizar las clases `acv` para buttons y `sc` para
      <div class="sc1">Mundo</div>
 
 ### Mas buttons:
-
 Un button que oculta y desoculta:
  
      <button class="acv2 activ_togg">Button Toggle</button>
@@ -42,3 +41,24 @@ Un contenedor con el titulo de su activador:
 Herencia de un button:
 
      <button class="acv3 addText"></button>
+
+Sub buttons de un button
+
+     <button class="acv4">Este tiene sub botones</button>
+     <div class="sc4">
+          <button class="acv4_1 getText">Sub 1</button>
+          <button class="acv4_2 getText">Sub 2</button>
+          <button class="acv4_3 getText">Sub 3 tiene mas botones!!</button>
+     </div>
+     <div class="sc4_1 h_4"></div>
+     <div class="sc4_2 h_4"></div>
+     <div class="sc4_3 h_4">
+         <button class="acv4_3_1 getText">4 Sub 3 1</button> 
+     </div>
+     <div class="sc4_3_1 h_5"></div>
+
+## Crear un índice de la app:
+
+     <div class="acv_Index"></div>
+
+Este captura todos los botones de todas las clases que empiecen por `acv` y al mimso tiempo la clase `getText` y los ubica dentro del div como un índice de un libro.
