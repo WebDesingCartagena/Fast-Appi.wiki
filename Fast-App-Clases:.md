@@ -13,7 +13,7 @@ Estos son los archivo necesarios para poder utilizar [Fast-Appi Clases](https://
 ##2. Después En su html...
 Crea un script que permitirá utilizar las clases `acv` para buttons y `sc` para dinamizar los contenedores html.
 
-     <script> $(document).ready(fucntion()
+     <script> $(document).ready(function()
      {
          var My_app = new doc("acv","sc");
          My_app.main();
