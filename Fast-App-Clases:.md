@@ -61,4 +61,23 @@ Sub buttons de un button
 
      <div class="acv_Index"></div>
 
+
 Este captura todos los botones de todas las clases que empiecen por `acv` y al mimso tiempo la clase `getText` y los ubica dentro del div como un índice de un libro.
+
+## Si se tienen dos o más objetos del tipo `doc` como:
+
+     <body>
+          <button class="a1id1 getText">Btn 1 app_1</button>
+          <div class="a1cl1 h_1 a2cl1_off"></div>
+          <button class="a2id1 getText">Btn 2 app_2</button>
+          <div class="a2cl1 h_2"></div>
+     </body>
+
+     <script> var app_1= new doc("a1id","a1cl");
+     var app_2= new doc("a2id","a2cl");
+     app_1.main();
+     app_2.main(); </script>
+
+     
+
+
