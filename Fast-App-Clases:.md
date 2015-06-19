@@ -70,7 +70,7 @@ Sub buttons de un button
 
      <body>
           <button class="a1id1 getText">Btn 1 app_1</button>
-          <div class="a1cl1 h_1 a2cl1_off"></div>
+          <div class="a1cl1 h_1 a2cl1_off"></div> <!-- 1 -->
           <button class="a2id1 getText">Btn 2 app_2</button>
           <div class="a2cl1 h_2"></div>
      </body>
@@ -80,7 +80,7 @@ Sub buttons de un button
      app_1.main();
      app_2.main(); </script>
 
-> _Para que una clase de un objeto pueda ocultar el contenedor bajo el poder de otra clase de otro objeto se utiliza la clase `nombreClase_off`_
+> _`<!-- 1 -->` Para que una clase de un objeto pueda ocultar el contenedor bajo el poder de otra clase de otro objeto se utiliza la clase `nombreClase_off`_
    
 
   
