@@ -1,6 +1,6 @@
 ***
 ##1. Archivos primarios
-Estos son los archivo necesarios para poder utilizar [Fast-Appi Clases](https://github.com/barjuegocreador93/Fast-Appi/tree/master/fast-appi_clases) 
+Estos son los archivo necesarios para poder utilizar [Fast-Appi](https://github.com/barjuegocreador93/Fast-Appi/tree/master/public_html/js) 
 
 1. `jquery-1.11.3.min.js`
 2. `FST-APP.js`
