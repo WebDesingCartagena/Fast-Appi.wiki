@@ -81,6 +81,10 @@ Sub buttons de un button
 
 > _`<!-- 1 -->` Para que una clase de un objeto pueda ocultar el contenedor bajo el poder de otra clase de otro objeto se utiliza la clase `nombreClase_off`_
    
+## Calses especiales:
 
+Puedes uasr a la clase esclava de tu activador para abrir elementos solamente o cerrarlos!! con sc#_off sc#_on
+
+`<header class="sc1_off sc2_on"><h1>Title Web</h1></header>`
   
 
