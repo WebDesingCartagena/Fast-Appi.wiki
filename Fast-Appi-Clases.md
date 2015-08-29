@@ -4,7 +4,7 @@
 
 ***
 ##1. Archivos primarios
-Estos son los archivo necesarios para poder utilizar [Fast-Appi](https://github.com/barjuegocreador93/Fast-Appi/tree/master/js) 
+>_Estos son los archivo necesarios para poder utilizar_ [Fast-Appi](https://github.com/barjuegocreador93/Fast-Appi/tree/master/js) 
 
 1. `jquery-1.11.3.min.js`
 2. `FST-APP.js`
@@ -16,7 +16,7 @@ Estos son los archivo necesarios para poder utilizar [Fast-Appi](https://github.
 `<script src="FST-APP.js" type="text/javascript"></script>`
 
 ##2. Después En su html...
-Crea un script que permitirá utilizar las clases `acv` para buttons y `sc` para dinamizar los contenedores html.
+>_Crea un script que permitirá utilizar las clases `acv` para buttons y `sc` para dinamizar los contenedores html._
 
      <script> $(document).ready(function()
      {
@@ -31,23 +31,23 @@ Crea un script que permitirá utilizar las clases `acv` para buttons y `sc` para
      <div class="sc1">Mundo</div>
 
 ### Mas buttons:
-Un button que oculta y desoculta:
+>_Un button que oculta y desoculta:_
  
      <button class="acv2 activ_togg">Button Toggle</button>
      <div class="sc2">Wow 1</div>
 
-Un contenedor con el titulo de su activador:
+>_Un contenedor con el titulo de su activador:_
 
      <button class="acv3 getText">Esto</button>
      <div class="sc3 h_2">
           <section class="h_3"></section>
      </div>
 
-Herencia de un button:
+>_Herencia de un button:_
 
      <button class="acv3 addText"></button>
 
-Sub buttons de un button
+>_Sub buttons de un button_
 
      <button class="acv4">Este tiene sub botones</button>
      <div class="sc4">
@@ -87,7 +87,7 @@ Sub buttons de un button
    
 ## Calses especiales:
 
-Puedes uasr a la clase esclava de tu activador para abrir elementos solamente o cerrarlos!! con sc#_off sc#_on
+>_Puedes uasr a la clase esclava de tu activador para abrir elementos solamente o cerrarlos!! con sc#_off sc#_on_
 
 `<header class="sc1_off sc2_on"><h1>Title Web</h1></header>`
   
