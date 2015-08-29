@@ -1,3 +1,7 @@
+# Prueva el codigo:
+
+[Fast-Api Code](https://www.codecademy.com/es/teraRunner66919/codebits/uTaY68)
+
 ***
 ##1. Archivos primarios
 Estos son los archivo necesarios para poder utilizar [Fast-Appi](https://github.com/barjuegocreador93/Fast-Appi/tree/master/js) 
